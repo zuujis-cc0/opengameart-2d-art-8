@@ -1,0 +1,36 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_26_8438)">
+<g clip-path="url(#clip1_26_8438)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M68.2339 187.819C68.2339 176.921 70.046 166.171 73.5288 156.2C77.0118 146.229 82.0702 137.306 88.3201 129.895L77.5013 120.772C70.0765 129.576 64.1867 140.029 60.1684 151.533C56.1501 163.037 54.0819 175.367 54.0819 187.819C54.0819 211.877 89.8808 214 134.041 214C178.201 214 214 214 214 187.819C214 175.367 211.932 163.037 207.913 151.533C203.895 140.029 198.005 129.576 190.581 120.772C183.156 111.967 174.341 104.983 164.64 100.218C154.939 95.4526 144.541 93 134.041 93C123.541 93 113.143 95.4526 103.442 100.218C93.7408 104.983 84.9262 111.967 77.5013 120.772L88.3201 129.895C94.5667 122.488 101.851 116.766 109.681 112.92C117.499 109.08 125.768 107.152 134.041 107.152C142.314 107.152 150.582 109.08 158.401 112.92C166.231 116.766 173.515 122.488 179.762 129.895C186.012 137.306 191.07 146.229 194.553 156.2C198.036 166.171 199.848 176.921 199.848 187.819C199.848 190.679 199.076 191.683 198.192 192.488C196.743 193.806 193.62 195.53 187.459 196.924C174.892 199.766 156.768 199.848 134.041 199.848C111.673 199.848 93.402 199.25 80.8627 196.184C74.6451 194.664 71.3307 192.866 69.7466 191.463C68.7219 190.556 68.2339 189.765 68.2339 187.819Z" fill="#006D74"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M60.0896 151.533C56.0693 163.037 54 175.367 54 187.819C54 211.877 89.8172 214 134 214C178.183 214 214 214 214 187.819C214 175.367 211.931 163.037 207.91 151.533C203.89 140.029 197.997 129.576 190.569 120.772C183.14 111.967 174.321 104.983 164.615 100.218C154.909 95.4526 144.506 93 134 93C123.494 93 113.091 95.4526 103.385 100.218C93.6793 104.983 84.8601 111.967 77.4315 120.772C70.0028 129.576 64.11 140.029 60.0896 151.533Z" fill="#00FFF0" fill-opacity="0.48"/>
+<ellipse rx="12" ry="21.5" transform="matrix(-1 0 0 1 63 151.5)" fill="#006C7A"/>
+<ellipse rx="12.5" ry="21.5" transform="matrix(-1 0 0 1 119.5 151.5)" fill="#006C7A"/>
+<ellipse rx="4.5" ry="7.5" transform="matrix(-1 0 0 1 122.5 147.5)" fill="white"/>
+<ellipse rx="4.5" ry="7.5" transform="matrix(-1 0 0 1 65.5 147.5)" fill="white"/>
+<ellipse rx="6.48667" ry="14.8596" transform="matrix(-0.715804 0.698302 0.698302 0.715804 166.929 130.837)" fill="white" fill-opacity="0.47"/>
+<ellipse rx="2.22756" ry="5.1029" transform="matrix(-0.715804 0.698302 0.698302 0.715804 172.047 148.448)" fill="white" fill-opacity="0.47"/>
+<ellipse rx="2.22756" ry="5.1029" transform="matrix(0.333101 -0.942891 -0.942891 -0.333101 146.178 115.905)" fill="white" fill-opacity="0.47"/>
+<rect x="14" y="54" width="231" height="202" rx="24" fill="url(#paint0_radial_26_8438)" fill-opacity="0.36"/>
+<rect x="14" y="54" width="231" height="202" rx="24" stroke="#33C7DB"/>
+<path d="M224.999 178L225 193L172.5 236L154 236L224.999 178Z" fill="white" fill-opacity="0.47"/>
+<path d="M225 97.5L225 166.5L137 236H55L225 97.5Z" fill="white" fill-opacity="0.51"/>
+<line x1="48.5" y1="75.5" x2="211.5" y2="75.5" stroke="url(#paint1_linear_26_8438)" stroke-opacity="0.29" stroke-width="23" stroke-linecap="round"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_26_8438" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(129.5 155) rotate(90) scale(101 115.5)">
+<stop stop-color="#CEFCFF"/>
+<stop offset="0.411458" stop-color="#0FF0FF"/>
+</radialGradient>
+<linearGradient id="paint1_linear_26_8438" x1="130" y1="87" x2="130.352" y2="72.4913" gradientUnits="userSpaceOnUse">
+<stop offset="0.328125" stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0.46"/>
+</linearGradient>
+<clipPath id="clip0_26_8438">
+<rect width="256" height="256" fill="white"/>
+</clipPath>
+<clipPath id="clip1_26_8438">
+<rect width="1280" height="1024" fill="white" transform="translate(-768 -768)"/>
+</clipPath>
+</defs>
+</svg>
